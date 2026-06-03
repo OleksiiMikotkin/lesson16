@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(pip install \"mcp[cli]\" 2>&1)"
+    ]
+  }
+}

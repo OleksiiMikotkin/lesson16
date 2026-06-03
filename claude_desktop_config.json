@@ -1,0 +1,42 @@
+{
+  "mcpServers": {
+    "notes": {
+      "command": "d:\\Projects\\Alex\\RD\\Hausaufgaben\\lesson 16 - mcp-model-context-protocol\\homework_mcp\\.venv\\Scripts\\python.exe",
+      "args": [
+        "d:\\Projects\\Alex\\RD\\Hausaufgaben\\lesson 16 - mcp-model-context-protocol\\homework_mcp\\notes_server.py"
+      ]
+    },
+    "git": {
+      "command": "d:\\Projects\\Alex\\RD\\Hausaufgaben\\lesson 16 - mcp-model-context-protocol\\homework_mcp\\.venv\\Scripts\\python.exe",
+      "args": [
+        "d:\\Projects\\Alex\\RD\\Hausaufgaben\\lesson 16 - mcp-model-context-protocol\\homework_mcp\\git_server.py"
+      ],
+      "env": {
+        "GIT_REPO_PATH": "D:\\Projects\\temp\\lesson16_test"
+      }
+    }
+  },
+  "coworkUserFilesPath": "C:\\Users\\alexeym\\Claude",
+  "preferences": {
+    "coworkScheduledTasksEnabled": false,
+    "ccdScheduledTasksEnabled": true,
+    "bypassPermissionsGateByAccount": {
+      "7c57c05a-5ec9-4856-a1fc-4c2608d89768": false
+    },
+    "coworkWebSearchEnabled": true,
+    "remoteToolsDeviceName": "nb161",
+    "epitaxyPrefs": {
+      "starred-local-code-sessions": [],
+      "starred-cowork-spaces": [],
+      "starred-session-groups": [],
+      "dframe-local-slice": {
+        "pinnedOrder": [],
+        "customGroupAssignments": {},
+        "customGroupOrder": {}
+      }
+    },
+    "coworkModelAutoFallbackByAccount": {
+      "7c57c05a-5ec9-4856-a1fc-4c2608d89768": true
+    }
+  }
+}

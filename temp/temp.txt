@@ -1,0 +1,4 @@
+cd d:\Projects\Alex\RD\Hausaufgaben\lesson\ 16\ -\ mcp-model-context-protocol\homework_mcp\.\.venv\Scripts\python.exe git_server.py
+
+
+Show git status of folder. Use git mcp server for it. Do it for folder D:\Projects\temp\lesson16_test\

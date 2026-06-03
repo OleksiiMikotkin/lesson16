@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "notes-server": {
+      "command": "C:\\Users\\alexeym\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "args": [
+        "d:\\Projects\\Alex\\RD\\Hausaufgaben\\lesson 16 - mcp-model-context-protocol\\homework_mcp\\notes_server.py"
+      ]
+    },
+    "git-server": {
+      "command": "C:\\Users\\alexeym\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "args": [
+        "d:\\Projects\\Alex\\RD\\Hausaufgaben\\lesson 16 - mcp-model-context-protocol\\homework_mcp\\git_server.py"
+      ],
+      "env": {
+        "GIT_REPO_PATH": "D:\\Projects\\temp\\lesson16_test"
+      }
+    }
+  }
+}
